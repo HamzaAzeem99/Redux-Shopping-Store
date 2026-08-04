@@ -1,0 +1,278 @@
+/* * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+body {
+    width: 100vw;
+    overflow-x: hidden;
+    background-color: #fff9eb;
+    padding: 20px 70px;
+}
+
+nav .logo img {
+    height: 63px;
+    width: 127px;
+}
+
+nav {
+    border-bottom: 1px solid #2626261F;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 77px;
+}
+
+main .shortP {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 30px;
+    color: #F9B800;
+    text-transform: uppercase;
+}
+
+main {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    margin-right: 10%;
+    margin-left: 10%;
+    margin-top: 10%;
+    align-items: center;
+}
+
+.longP {
+    font-weight: 700;
+    font-style: bold;
+    font-size: 80px;
+    color: #262626;
+    text-transform: uppercase;
+}
+
+.btn-sec {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    justify-content: center;
+}
+
+.btn-sec button {
+
+    width: 265px;
+    height: 58px;
+    border-radius: 5000px;
+    padding: 14px 40px 14px 20px;
+    border: none;
+    background-color: #FFFFFF;
+}
+
+.btn-sec button img {
+    height: 24.9609375px;
+    width: 24.9609375px;
+}
+
+.mainbtn button {
+    background-color: #F9B800;
+    width: 350px;
+    height: 78px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 5000px;
+    padding: 22px 50px 24px 50px;
+    border: none;
+
+    font-weight: 700;
+    font-style: bold;
+    font-size: 24px;
+    color: #262626;
+    text-transform: uppercase;
+}
+
+.yellow-div {
+    margin-left: -30px;
+    width: 1700px;
+    height: 814px;
+    border-radius: 100px;
+    background-color: #F9B800;
+    margin-top: 100px;
+    padding: 50px;
+    display: flex;
+    gap: 44px;
+    justify-content: center;
+    align-items: center;
+}
+
+.yellow-div .left .vitae{
+    font-weight: 700;
+    font-style: bold;
+    font-size: 50px;
+    color: #262626;
+}
+
+.yellow-div .left {
+    width: 575.3012084960938px;
+    display: flex;
+    flex-direction: column;
+    gap: 44px;
+}
+
+.yellow-div .left button {
+    background-color: #262626;
+    width: 350px;
+    height: 78px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 5000px;
+    padding: 22px 50px 24px 50px;
+    border: none;
+
+    font-weight: 700;
+    font-style: bold;
+    font-size: 24px;
+    color: #FFFFFF;
+    text-transform: uppercase;
+}
+
+
+
+
+
+.white-div {
+    margin-left: -30px;
+    width: 1700px;
+    height: 672px;
+    border-radius: 100px;
+    background-color: #FFFFFF;
+    margin-top: 100px;
+    padding: 50px;
+    display: flex;
+    gap: 100px;
+    flex-direction: row-reverse;
+    justify-content:center;
+    align-items: center;
+}
+
+.white-div .left .vitae{
+    font-weight: 700;
+    font-style: bold;
+    font-size: 40px;
+    color: #262626;
+}
+
+.white-div .left {
+    width: 575.3012084960938px;
+    display: flex;
+    flex-direction: column;
+    gap: 44px;
+}
+.white-div .left .vitaea{
+    font-weight: 700;
+    font-style: bold;
+    font-size: 24px;
+    color: #262626;
+} */
+
+
+.main {
+    background-image: linear-gradient(rgb(0 0 0 / 0.4), rgb(0 0 0 / 0.4)), url("../assets/hero.jpg");
+    background-position: center;
+    background-size: cover;
+    width: 100vw;
+    height: 91.6vh;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding: 10px;
+}
+
+
+.main p {
+    font-family: "Sekuya", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    color: lightgreen;
+    font-size: 100px;
+}
+
+.main button {
+    width: 200px;
+    height: 50px;
+    border-radius: 5px;
+    border: 2px solid lightgreen;
+    background-color: lightgreen;
+    color: black;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 20px;
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+.main button:hover {
+    background-color: transparent;
+    color: lightgreen;
+}
+
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+}
+
+h1 {
+    font-family: "Sekuya", system-ui;
+    font-weight: 400;
+    text-align: center;
+    font-style: normal;
+    margin: 50px;
+    padding: 20px;
+    border-bottom: 2px solid black;
+    border-top: 2px solid black;
+}
+
+
+@media screen and (max-width:826px) {
+    .main p {
+        font-family: "Sekuya", system-ui;
+        font-weight: 400;
+        font-style: normal;
+        color: lightgreen;
+        font-size: 12vw;
+    }
+
+    .main button {
+        width: 30vw;
+        height: 40px;
+        margin: 10px;
+        font-size: 3.2vw;
+    }
+
+    .main {
+        width: 100vw;
+        height: 50vh;
+        display: flex;
+        justify-content: center;
+    }
+
+    h1 {
+        font-family: "Sekuya", system-ui;
+        font-weight: 400;
+        text-align: center;
+        font-style: normal;
+        margin: 30px;
+        padding: 20px;
+    }
+
+
+}
